@@ -4,8 +4,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Web-blue.svg)](index.html)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(Pure%20HTML%2FJS)-brightgreen.svg)](index.html)
 [![Methodology](https://img.shields.io/badge/Methodology-Stanford%20d.school%20Design%20Thinking-orange.svg)](docs/)
-
-> **Design Thinking Project Submission**  
+  
 > *Targeted at Eliminating Student Admission Uncertainty and Commercial Broker Spam in Higher Education.*
 
 ---
